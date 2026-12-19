@@ -1,0 +1,1 @@
+function e(e,t,n){let r=Math.max(1,Math.floor(n)),i=e.length,a=0;if(t){let n=e.findIndex(e=>e.key===t.key);if(n<0)return{items:[],nextCursor:null,remaining:0,total:i};a=n+1}let o=e.slice(a,a+r),s=a+o.length,c=o[o.length-1];return{items:o,nextCursor:s<i&&c?{date:c.date,key:c.key}:null,remaining:Math.max(0,i-s),total:i}}export{e as t};

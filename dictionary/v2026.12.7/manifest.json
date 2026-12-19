@@ -1,0 +1,74 @@
+{
+  "version": "2026.12.7",
+  "releasedAt": "2026-12-19",
+  "generatedAt": "2026-12-19T21:00:35+08:00",
+  "source": "dictionary/dict-seed-v2026.12.7.json",
+  "categories": {
+    "bodySites": {
+      "file": "v2026.12.7/body-sites.json",
+      "sha256": "2f3bcb6c6f2a4b0cb6bbe3124100dc5d6c5624f62b0f27a64acd685f4c2c31cb",
+      "bytes": 24200,
+      "count": 100
+    },
+    "problems": {
+      "file": "v2026.12.7/problems.json",
+      "sha256": "b1182cf2da1f7db639a2331e33eb7eaad7219f70c690d69782bb65403ae38bbb",
+      "bytes": 85422,
+      "count": 300
+    },
+    "drugs": {
+      "file": "v2026.12.7/drugs.json",
+      "sha256": "fa9151c5bcaa32573a2675c0fc74a0701d2594a234d677f92d7813b3165a1f8d",
+      "bytes": 106753,
+      "count": 300
+    },
+    "forms": {
+      "file": "v2026.12.7/forms.json",
+      "sha256": "8bc1488c3ae6d9d2fcfe293168e5cee34ed2981c26cee45ffa5b17bb27119865",
+      "bytes": 22859,
+      "count": 100
+    },
+    "dosing": {
+      "file": "v2026.12.7/dosing.json",
+      "sha256": "2825ad776c5351b8a374dcf2bb903e8b265e7915ad90a9bc75d2f8e69c39dcdb",
+      "bytes": 22250,
+      "count": 103
+    },
+    "departments": {
+      "file": "v2026.12.7/departments.json",
+      "sha256": "8f69cc80ab83ec352a231068d4cf867d64796308eaa58fb08a7a3a872b905cfc",
+      "bytes": 28896,
+      "count": 113
+    }
+  },
+  "pendingReview": [
+    "drug:amoxicillin-clavulanate-dry-suspension",
+    "drug:bfgf-gel",
+    "drug:boric-acid-borneol-ear-drop",
+    "drug:chilblain-ointment",
+    "drug:compound-camphor-cream",
+    "drug:compound-menthol-nasal-drop",
+    "drug:dextromethorphan-guaifenesin-syrup",
+    "drug:glutamine-compound-capsule",
+    "drug:heparin-allantoin-gel",
+    "drug:mucopolysaccharide-cream",
+    "drug:naftifine-ketoconazole-cream",
+    "drug:potassium-magnesium-aspartate-tablet",
+    "drug:salicylic-acid-ointment",
+    "drug:salicylic-acid-plaster",
+    "drug:saline-nasal-spray",
+    "drug:silicone-gel",
+    "drug:sodium-hyaluronate-eye-gel",
+    "drug:triamcinolone-econazole-cream",
+    "drug:triamcinolone-urea-cream",
+    "drug:vitamin-ad-drops"
+  ],
+  "gate": {
+    "releaseReady": false,
+    "pendingSpecCount": 20,
+    "medicalReviewedCount": 0,
+    "reviewPendingCount": 600,
+    "deprecatedCount": 1,
+    "note": "存在未核实规格：前台标「待核」，不自动回填，不冒充正式发布"
+  }
+}

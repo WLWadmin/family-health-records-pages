@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="42" fill="#264c41" />
+  <circle cx="96" cy="94" r="58" fill="none" stroke="#e2ebe5" stroke-width="3" opacity="0.55" />
+  <text x="96" y="118" text-anchor="middle" font-family="Songti SC, Noto Serif SC, Georgia, serif" font-size="78" fill="#fbf8f1">历</text>
+</svg>
