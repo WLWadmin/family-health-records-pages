@@ -6,38 +6,38 @@
   "categories": {
     "bodySites": {
       "file": "v2026.12.7/body-sites.json",
-      "sha256": "2039af37f029c2f43925b8d2abf6ab669c304852e5f675e8fcf3a732203c2839",
-      "bytes": 25499,
-      "count": 105
+      "sha256": "cc4d30291e876efe6b60da444dfc1971f220c26989c13ea86eea418d007a1067",
+      "bytes": 36602,
+      "count": 146
     },
     "problems": {
       "file": "v2026.12.7/problems.json",
-      "sha256": "b1182cf2da1f7db639a2331e33eb7eaad7219f70c690d69782bb65403ae38bbb",
-      "bytes": 85422,
+      "sha256": "e21e53412999f3d657bbc457ce691967c8cf0e5d251e3fb2438fd49967b86c60",
+      "bytes": 90222,
       "count": 300
     },
     "drugs": {
       "file": "v2026.12.7/drugs.json",
-      "sha256": "fa9151c5bcaa32573a2675c0fc74a0701d2594a234d677f92d7813b3165a1f8d",
-      "bytes": 106753,
+      "sha256": "86bf4d34e0fa2d1624d31baccb69a523a9ad63eba6bf01488b7505983b2211c2",
+      "bytes": 111553,
       "count": 300
     },
     "forms": {
       "file": "v2026.12.7/forms.json",
-      "sha256": "8bc1488c3ae6d9d2fcfe293168e5cee34ed2981c26cee45ffa5b17bb27119865",
-      "bytes": 22859,
+      "sha256": "e19859cc44f73fee66c386fe8ead4327d5c690bbe20b47b2e8eff5805012f31e",
+      "bytes": 24459,
       "count": 100
     },
     "dosing": {
       "file": "v2026.12.7/dosing.json",
-      "sha256": "2825ad776c5351b8a374dcf2bb903e8b265e7915ad90a9bc75d2f8e69c39dcdb",
-      "bytes": 22250,
+      "sha256": "d1bf26389ead952cd4fb5646dfb60a83d960e3a5b4faabce9b30cf9dadb0ef6d",
+      "bytes": 23898,
       "count": 103
     },
     "departments": {
       "file": "v2026.12.7/departments.json",
-      "sha256": "8f69cc80ab83ec352a231068d4cf867d64796308eaa58fb08a7a3a872b905cfc",
-      "bytes": 28896,
+      "sha256": "861d264fafae5fe682673b0cd1da39e2623d75c0386d6e4ec166c29f3683aa13",
+      "bytes": 30704,
       "count": 113
     }
   },
