@@ -1,1 +1,0 @@
-import{dn as e,fn as t}from"./index-BvOLiOW9.js";var n=e();function r({children:e,accent:r=!1,dashed:i=!1,className:a}){return n.jsx(`div`,{className:t(`card`,r&&`card--accent`,i&&`card--dashed`,a),children:e})}export{r as t};

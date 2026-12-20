@@ -6,9 +6,9 @@
   "categories": {
     "bodySites": {
       "file": "v2026.12.7/body-sites.json",
-      "sha256": "2f3bcb6c6f2a4b0cb6bbe3124100dc5d6c5624f62b0f27a64acd685f4c2c31cb",
-      "bytes": 24200,
-      "count": 100
+      "sha256": "2039af37f029c2f43925b8d2abf6ab669c304852e5f675e8fcf3a732203c2839",
+      "bytes": 25499,
+      "count": 105
     },
     "problems": {
       "file": "v2026.12.7/problems.json",
