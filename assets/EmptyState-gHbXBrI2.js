@@ -1,1 +1,0 @@
-import{t as e}from"./Card-BVYapT5i.js";import{dn as t}from"./index-DQmyHyQA.js";var n=t();function r({title:t,description:r,action:i}){return n.jsxs(e,{dashed:!0,className:`empty`,children:[n.jsx(`p`,{className:`empty__title`,children:t}),r?n.jsx(`p`,{className:`empty__text`,children:r}):null,i?n.jsx(`div`,{className:`empty__action`,children:i}):null]})}export{r as t};
