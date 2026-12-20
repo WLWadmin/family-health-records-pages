@@ -1,0 +1,1 @@
+import{dn as e}from"./index-DQmyHyQA.js";var t=e();function n({value:e,options:n,onChange:r,ariaLabel:i}){return t.jsx(`div`,{className:`chip-row`,role:`group`,"aria-label":i,children:n.map(n=>t.jsx(`button`,{type:`button`,className:e===n.value?`chip chip--active`:`chip`,"aria-pressed":e===n.value,onClick:()=>r(n.value),children:n.label},n.value))})}export{n as t};

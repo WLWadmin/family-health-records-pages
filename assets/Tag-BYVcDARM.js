@@ -1,1 +1,0 @@
-import{It as e,Lt as t}from"./index-CJyQ0heN.js";var n=e();function r({children:e,tone:r=`neutral`}){return n.jsx(`span`,{className:t(`tag`,`tag--${r}`),children:e})}export{r as t};

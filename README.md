@@ -1,9 +1,7 @@
-# family-health-records-pages
+# 疾病档案 · Web 构建产物
 
-本仓库只包含「家庭病历」Web MVP 的**编译产物**，用于 GitHub Pages 静态托管。
+这是「疾病档案」GitHub Pages 的**编译产物**，由私有仓库 `WLWadmin/family-health-records` 构建后发布，请勿在本仓库直接改代码。
 
-- 源码、开发文档与测试位于私有仓库：`WLWadmin/family-health-records`
-- 构建命令：`VITE_BASE=/family-health-records-pages/ npm run build`
-- 请勿直接修改本仓库文件；每次发布由私有仓库重新构建后整目录覆盖。
-
-站点入口：https://wlwadmin.github.io/family-health-records-pages/
+- 源码、测试、文档、词表源数据都在私有仓库。
+- 构建命令：`VITE_BASE=/family-health-records-pages/ npm run build`。
+- 数据只保存在浏览器 IndexedDB；无账号、无服务器、无云同步。
