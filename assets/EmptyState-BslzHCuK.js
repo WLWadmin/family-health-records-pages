@@ -1,1 +1,0 @@
-import{t as e}from"./Card-FNTA2ijg.js";import{Ln as t}from"./index-CH15WHql.js";var n=t();function r({title:t,description:r,action:i}){return n.jsxs(e,{dashed:!0,className:`empty`,children:[n.jsx(`p`,{className:`empty__title`,children:t}),r?n.jsx(`p`,{className:`empty__text`,children:r}):null,i?n.jsx(`div`,{className:`empty__action`,children:i}):null]})}export{r as t};
